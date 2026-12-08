@@ -138,6 +138,7 @@ function mapMessage(message) {
 }
 if (window.L && typeof streetGeometry !== 'undefined') {
   map = L.map('map', { scrollWheelZoom: false, zoomControl: false }).setView([45.035, 41.966], 12);
+  map.attributionControl.setPrefix(false);
   L.control.zoom({ zoomInTitle: 'Приблизить', zoomOutTitle: 'Отдалить' }).addTo(map);
   const tiles = L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
     maxZoom: 19, attribution: '© <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>'
